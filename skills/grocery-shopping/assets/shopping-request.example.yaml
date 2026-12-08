@@ -1,0 +1,23 @@
+# Fictional example. The agent reads this as task information.
+# This file does not configure a browser, authenticate, or run shopping code.
+mode: cart                       # plan | cart | reconcile
+store_url: https://barbora.lv/
+country: Latvia
+list_source: shopping-list.md     # Or paste a list in your message.
+list_language: English
+budget:
+  amount: 60
+  currency: EUR
+  scope: full_basket_with_fees
+preferences:
+  dietary_requirements: []        # Supply your own requirements if any.
+  excluded_ingredients: []
+  preferred_brands: []
+  substitutions: equivalent_only
+  promotions: prefer             # prefer | only | no_preference
+  extras: none
+  quantity_rounding: modest_for_approximate_only
+checklist:
+  update: false
+  destination: null              # Optional file or note chosen by the user.
+# Checkout is a separate, explicitly authorized transaction.
