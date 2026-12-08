@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grocery Shopping"
+  short_description: "Build grocery baskets from your own shopping list"
+  default_prompt: "Use $grocery-shopping with my shopping list and chosen grocery store to prepare a basket for review."
