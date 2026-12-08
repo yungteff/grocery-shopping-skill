@@ -1,0 +1,20 @@
+# Keep real shopping inputs and account data out of public commits.
+/private/
+shopping-list.md
+shopping-request.yaml
+*.local.*
+.env
+.env.*
+!.env.example
+/receipts/
+/screenshots/
+/browser-data/
+/sessions/
+/auth/
+playwright/.auth/
+storage-state*.json
+cookies*.json
+cookies*.txt
+__pycache__/
+*.py[cod]
+.DS_Store
